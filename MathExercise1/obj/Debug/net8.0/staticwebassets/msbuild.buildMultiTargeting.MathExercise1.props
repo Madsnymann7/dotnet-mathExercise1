@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/MathExercise1.props" />
+</Project>
